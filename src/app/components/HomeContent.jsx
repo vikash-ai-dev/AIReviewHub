@@ -15,7 +15,7 @@ export default function HomeContent() {
 
   const handleSearch = () => {
     if (searchQuery.trim()===""){
-      setFilteredTools(tools);
+      setFilteredTools(tools); 
       return;
     }
   
@@ -46,7 +46,7 @@ export default function HomeContent() {
           </p>
 
           {/* Search */}
-          <div className="mt-10 flex w-full max-w-2xl gap-3">
+          <div className="mt-10 flex w-full max-w-2xl flex-col gap-3 sm:flex-row">
 
             <input
               type="text"
