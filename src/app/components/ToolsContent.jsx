@@ -50,12 +50,12 @@ function ToolsContent() {
   return (
     <main className="min-h-screen bg-[#0B0B0F] pb-12 text-white">
       <Navbar />
-      <section className="mx-auto max-w-6xl px-5">
-        <h1 className="mt-6 text-5xl font-bold tracking-tight sm:text-6xl">
+      <section className="mx-auto max-w-6xl px-5 md:px-10 lg:px-10">
+        <h1 className="mt-6 text-5xl font-bold tracking-tight sm:text-6xl text-center md:text-left lg:ml-0">
           AI Tools
         </h1>
 
-        <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400">
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400 text-center md:text-left  lg:ml-0">
           Discover AI tools that can help you work, learn, create, and grow.
         </p>
 
@@ -116,7 +116,7 @@ function ToolsContent() {
 
         <section className="mt-16">
           <h2 className="text-2xl font-bold">Featured AI Tools</h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {filteredTools.map((tool) => (
               <ToolCard key={tool.slug} tool={tool} />
             ))}

@@ -36,7 +36,7 @@ const GuidesContent = () => {
 
             <Navbar />
 
-            <div className="mx-auto max-w-6xl px-5">
+            <div className="mx-auto max-w-6xl px-5 mt-5">
 
                 <section className="flex flex-col gap-4 items-center">
 
@@ -65,7 +65,7 @@ const GuidesContent = () => {
 
                 </section>
 
-                <section className="mt-12 flex flex-col gap-5">
+                <section className="mt-12 md:p-5 lg:p-0 flex flex-col gap-5">
 
                     <h2 className="text-2xl font-semibold text-white">Explore All Guides</h2>
 

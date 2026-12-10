@@ -26,16 +26,16 @@ const Categories = () => {
       <Navbar />
 
       <section className="mx-5 max-w-6xl pt-10 md:mx-14">
-        <h1 className="text-3xl font-bold tracking-tight text-white">
+        <h1 className="text-3xl font-bold tracking-tight text-white text-center md:text-left">
           Explore AI Tool Categories
         </h1>
 
-        <p className="mt-2 text-base leading-7 text-zinc-400">
+        <p className="mt-2 text-base leading-7 text-zinc-400 text-center md:text-left">
           Browse AI tools by category to find the right fit for your workflow.
         </p>
       </section>
 
-      <div className="mx-5 mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 md:mx-14 lg:grid-cols-3">
+      <div className="mx-5 mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 md:mx-14 xl:grid-cols-3">
         {categories.map((category) => {
           const Icon = category.icon;
           const toolCount = tools.filter(
