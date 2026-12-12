@@ -35,8 +35,12 @@ export const metadata = {
     images: ["/og-image.png"],
   },
   icons: {
-    icon: "/icon.svg",
-    shortcut: "/favicon.ico",
+    icon: [
+      {
+        url: "/icon.svg",
+        type: "image/svg+xml",
+      },
+    ],
     apple: "/apple-touch-icon.png",
   },
 };

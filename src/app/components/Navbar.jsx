@@ -1,55 +1,72 @@
+
 "use client";
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import Link from "next/link";
-
+import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
 
+  const navLinks = [
+    { name: "AI Tools", href: "/tools" },
+    { name: "Categories", href: "/categories" },
+    { name: "Guides", href: "/guides" },
+    { name: "About", href: "/about" },
+  ];
+
   return (
-    <nav className="relative flex items-center justify-between px-6 py-6 md:px-10 lg:px-20">
+    <nav className="sticky top-0 z-50 w-full navbar-glass border-b border-white/10 bg-[#0B0B0F]/85 px-6 py-4 backdrop-blur-xl md:px-10 lg:px-20">
+
       {/* Brand */}
-      <Link
-        href="/"
-      >
-        <img src="	/logo-primary.svg" alt="	AIReviewHub" width={180} height={40} />
+      <div className="flex items-center justify-between">
+        <Link href="/">
+          <img
+            src="/logo-primary.svg"
+            alt="AIReviewHub"
+            width={180}
+            height={40}
+          />
+        </Link>
 
-      </Link>
-      <button
-        onClick={() => setIsMenuOpen(!isMenuOpen)}
-        className="text-white sm:hidden"
-      >
-        {isMenuOpen ? "Close" : "Menu"}
-      </button>
+        {/* Mobile Menu Button */}
+        <button
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isMenuOpen}
+          className="rounded-lg p-2 text-zinc-300 transition hover:bg-white/10 hover:text-violet-400 sm:hidden"
+        >
+          {isMenuOpen ? (
+            <X size={24} />
+          ) : (
+            <Menu size={24} />
+          )}
+        </button>
 
-      {/* Navigation */}
-      <ul
-        className={`${isMenuOpen ? "flex" : "hidden"
-          } absolute left-0 right-0 top-full flex-col gap-4 bg-[#0B0B0F] px-6 py-6 sm:static sm:flex sm:flex-row sm:gap-6 sm:bg-transparent sm:p-0 text-sm text-zinc-400`}
-      >
-        <li>
-          <Link href="/tools" className={`transition hover:text-violet-400 ${pathname === "/tools" ? "text-violet-400 font-semibold" : ""
-            }`}>AI Tools</Link>
-        </li>
-
-        <li>
-          <Link href="/categories" className={`transition hover:text-violet-400 ${pathname === "/categories" ? "text-violet-400 font-semibold" : ""
-            }`}>Categories</Link>
-        </li>
-
-        <li>
-          <Link href="/guides" className={` transition hover:text-violet-400 ${pathname === "/guides" ? "text-violet-400 font-semibold" : ""
-            }`}>Guides</Link>
-        </li>
-
-        <li>
-          <Link href="/about" className={`transition hover:text-violet-400 ${pathname === "/about" ? "text-violet-400 font-semibold" : ""
-            }`}>About</Link>
-        </li>
-      </ul>
+        {/* Navigation */}
+        <ul
+          className={`${isMenuOpen ? "flex" : "hidden"
+            } absolute left-0 right-0 top-full z-50 flex-col gap-3 border-b border-white/10 bg-[#0B0B0F]/95 px-6 py-5 backdrop-blur-xl sm:static sm:flex sm:flex-row sm:items-center sm:gap-2 sm:border-0 sm:bg-transparent sm:p-0`}
+        >
+          {navLinks.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                onClick={() => setIsMenuOpen(false)}
+                className={`nav-link-glass font-semibold ${pathname === link.href ||
+                    pathname.startsWith(`${link.href}/`)
+                    ? "nav-link-active"
+                    : ""
+                  }`}
+              >
+                {link.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </nav>
   );
 }

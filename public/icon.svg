@@ -1,4 +1,14 @@
+
 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path id="Prism-Primary" d="M6 42L20.5 6H27.5L32.45 18.46L24 21L16 42H6Z" fill="#F5F5F8"/>
-  <path id="Prism-Wedge" d="M25.88 25.93L34.48 23.35L42 42H32L25.88 25.93Z" fill="#7C5CFF"/>
+  <path
+    id="Prism-Primary"
+    d="M3 45L18.5 3H29.5L35 18.5L24 22L14 45H3Z"
+    fill="#F5F5F8"
+  />
+  <path
+    id="Prism-Wedge"
+    d="M25.5 26L37 22.5L45 45H32L25.5 26Z"
+    fill="#7C5CFF"
+  />
 </svg>
+
