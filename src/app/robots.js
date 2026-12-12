@@ -1,13 +1,11 @@
-import { userAgent } from "next/server";
 
 
 export default function robots() {
-
-    return {
-        rules: {
-            userAgent: "*",
-            allow: "/",
-        },
-        sitemap: "https://ai-review-hub-mu.vercel.app/sitemap.xml",
-    }
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    sitemap: "https://aireviewhub.patelvikash6777.workers.dev/sitemap.xml",
+  };
 }

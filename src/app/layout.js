@@ -14,7 +14,9 @@ const geistMono = Geist_Mono({
 
 
 export const metadata = {
-  metadataBase: new URL("https://ai-review-hub-mu.vercel.app"),
+  metadataBase: new URL(
+  "https://aireviewhub.patelvikash6777.workers.dev"
+),
 
   verification: {
     google: "3Rw1PivnvNNgDFuAesUp5dUI8qXWADvT_IKVBmECkWU",

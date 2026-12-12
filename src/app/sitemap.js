@@ -4,7 +4,7 @@ import guides from "./data/guides";
 
 export default function sitemap() {
 
-    const baseUrl = "https://ai-review-hub-mu.vercel.app";
+    const baseUrl = "https://aireviewhub.patelvikash6777.workers.dev";
 
     const staticPages = [
         "",
