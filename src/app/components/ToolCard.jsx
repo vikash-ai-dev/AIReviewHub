@@ -1,7 +1,8 @@
 import Link from "next/link";
 export default function ToolCard({ tool }) {
   return (
-    <article className="rounded-2xl border border-zinc-800 bg-[#15151C] p-6 transition hover:border-violet-500">
+    <article className="flex h-full flex-col rounded-2xl border border-zinc-800 bg-[#15151C] p-6 transition hover:border-violet-500">
+
       <h2 className="text-2xl font-bold text-white">{tool.name}</h2>
       <p className="mt-3 text-zinc-400 leading-6">{tool.description}</p>
 
@@ -24,15 +25,14 @@ export default function ToolCard({ tool }) {
 
         </div>
 
-
-
         <p>Best For: {tool.bestFor}</p>
+
       </div>
 
 
       <Link
         href={`/tools/${tool.slug}`}
-        className="mt-6 block w-full rounded-xl bg-violet-600 px-4 py-3 text-center font-semibold text-white transition hover:bg-violet-500"
+        className="mt-auto block w-full rounded-xl bg-violet-600 px-4 py-3 text-center font-semibold text-white transition hover:bg-violet-500"
       >
         View Details
       </Link>
